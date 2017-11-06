@@ -7,13 +7,19 @@
 
 ## Ubuntu
 
-Ubuntu에서는 세가지 방법 중 하나를 이용하여 설치가 가능합니다. Resilio Sync Share를 통해 다운받은 경우, [**2. tarball 압축 파일로 설치**](https://github.com/aiwc/test_world/wiki/Webots-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95#2-tarball-%EC%95%95%EC%B6%95-%ED%8C%8C%EC%9D%BC%EB%A1%9C-%EC%84%A4%EC%B9%98) 항목을 참조하여 설치합니다.
+Ubuntu에서는 세가지 방법 중 하나를 이용하여 설치가 가능합니다. Resilio Sync Share를 통해 다운받은 경우, [**tarball 압축 파일로 설치**](https://github.com/aiwc/test_world/wiki/Webots-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95#2-tarball-%EC%95%95%EC%B6%95-%ED%8C%8C%EC%9D%BC%EB%A1%9C-%EC%84%A4%EC%B9%98) 항목을 참조하여 설치합니다.
 
 ### **1. APT를 사용하여 설치**
 
 ### **2. tarball 압축 파일로 설치**
 
+tar 명령어를 이용하여 원하는 위치에 압축을 해제합니다.
 
+`tar xjf webots-(version)-x86-64.tar.bz2`
+
+압축 해제된 폴더의 'webots' 파일이 Webots Simulator 실행 파일입니다.
+
+### **3. DEB 패키지로 설치**
 
 ## Windows
 
