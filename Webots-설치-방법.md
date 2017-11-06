@@ -3,7 +3,7 @@
 > Resilio Sync AIWC Binary Sync Key
 > https://link.resilio.com/#f=webots_binaries&sz=0&t=2&s=DEIREMSM4ZGOIALBXFUTWS77ZKYDPULVYJDHBBJO3OUN54A3OOJA&i=CKWNZFQSPGZYYZATDVATXU7W23MCJPBE3&v=2.5
 
-## Windows
+아래 내용은 Webots 공식 홈페이지의 [Installation Procedure](https://www.cyberbotics.com/doc/guide/installation-procedure) 페이지를 참고하여 작성했습니다.
 
 ## Ubuntu
 
@@ -13,4 +13,8 @@ Ubuntu에서는 세가지 방법 중 하나를 이용하여 설치가 가능합�
 
 ### **2. tarball 압축 파일로 설치**
 
-이 Wiki의 내용은 Webots 공식 홈페이지의 [Installation Procedure](https://www.cyberbotics.com/doc/guide/installation-procedure) 페이지를 참고하여 작성했습니다.
+
+
+## Windows
+
+Windows에서는 exe 파일을 공식 홈페이지나 Resilio Syce Share를 통해 다운받아 실행시켜 설치를 진행합니다.
