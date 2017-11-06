@@ -11,6 +11,19 @@ Ubuntu에서는 세가지 방법 중 하나를 이용하여 설치가 가능합�
 
 ### **1. APT를 사용하여 설치**
 
+APT를 사용해 설치를 하기 위해서는 root 권한이 필요합니다. Cyberbotics의 Repository를 APT 패키지 매니저에 추가합니다.
+
+`apt-add-repository 'deb http://www.cyberbotics.com/debian/ binary-amd64/'`
+
+`apt-get update`
+
+Webots 공식 홈페이지에서 인증 키를 [다운](https://www.cyberbotics.com/Cyberbotics.asc)받고 아래의 명령어를 실행합니다.
+
+`apt-key add /(path to)/Cyberbotics.asc`
+
+`apt-get install webots`
+
+
 ### **2. tarball 압축 파일로 설치**
 
 tar 명령어를 이용하여 원하는 위치에 압축을 해제합니다.
@@ -18,6 +31,7 @@ tar 명령어를 이용하여 원하는 위치에 압축을 해제합니다.
 `tar xjf webots-(version)-x86-64.tar.bz2`
 
 압축 해제된 폴더의 'webots' 파일이 Webots Simulator 실행 파일입니다.
+
 
 ### **3. DEB 패키지로 설치**
 
