@@ -35,6 +35,11 @@ tar 명령어를 이용하여 원하는 위치에 압축을 해제합니다.
 
 ### **3. DEB 패키지로 설치**
 
+아래의 명령어를 실행합니다.
+
+`apt-get install /(path to)/webots_(version)_amd64.deb`
+
+
 ## Windows
 
 Windows에서는 exe 파일을 공식 홈페이지나 Resilio Syce Share를 통해 다운받아 실행시켜 설치를 진행합니다.
