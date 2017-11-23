@@ -11,7 +11,7 @@ AIWC 시뮬레이션을 사용하기 위해서는 Webots Robot Simulator PRO 라
 
 ### **3. Webots로 test_world를 실행**
 
-본 Repository에서 다운받을 수 있는 AIWC 시뮬레이터 파일 중 'test_world.wbt' 파일이 Webots 시뮬레이션 World 파일입니다. Webots에서 'test_world.wbt'를 로드합니다. 시뮬레이션을 진행(Ctrl + 2)하면 Referee 프로그램이 'skeleton-cpp'와 'random_walk' 두 AI 축구
+본 Repository에서 다운받을 수 있는 AIWC 시뮬레이터 파일 중 'aiwc_linux.wbt'와 ‘aiwc_windows.wbt’ 파일이 Webots 시뮬레이션 World 파일입니다. Webots에서 OS에 맞는 ‘.wbt’ 파일을 로드합니다. 시뮬레이션을 진행(Ctrl + 2)하면 Referee 프로그램이 'skeleton-cpp'와 'random_walk' 두 AI 축구
  예제 프로그램을 팀 AI로 실행시켜 경기를 진행하게 됩니다.
 
 
