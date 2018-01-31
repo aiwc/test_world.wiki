@@ -41,4 +41,4 @@ tar 명령어를 이용하여 원하는 위치에 압축을 해제합니다.
 
 ## Windows
 
-Windows에서는 exe 파일을 공식 홈페이지나 Resilio Syce Share를 통해 다운받아 실행시켜 설치를 진행합니다.
+Windows에서는 exe 파일을 공식 홈페이지나 Resilio Sync Share를 통해 다운받아 실행시켜 설치를 진행합니다.
