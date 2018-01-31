@@ -6,7 +6,7 @@ AI World Cup에서 사용하는 Webots 버전은 R2018a입니다.
 
 ## Ubuntu
 
-Ubuntu에서는 세가지 방법 중 하나를 이용하여 설치가 가능합니다. Resilio Sync Share를 통해 다운받은 경우, [**tarball 압축 파일로 설치**](https://github.com/aiwc/test_world/wiki/Webots-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95#2-tarball-%EC%95%95%EC%B6%95-%ED%8C%8C%EC%9D%BC%EB%A1%9C-%EC%84%A4%EC%B9%98) 항목을 참조하여 설치합니다.
+Ubuntu에서는 세가지 방법 중 하나를 이용하여 설치가 가능합니다.
 
 ### **1. APT를 사용하여 설치**
 
