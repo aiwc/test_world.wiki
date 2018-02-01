@@ -1,6 +1,6 @@
 - AI Soccer is held between two teams consisting of 5 AI Soccer robots each.
 
-- Game Duration: One game is run for 5 minutes (300 seconds).
+- Game Duration: One game is held for 5 minutes (300 seconds).
 
 - Goal: A goal happens when the center of the ball crosses the goal area. The position of all robots and the ball are reset to the initial position.
 
