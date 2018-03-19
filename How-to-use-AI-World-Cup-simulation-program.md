@@ -10,7 +10,7 @@ Please refer to [How to Install Webots](https://github.com/aiwc/test_world/wiki/
 Run Webots and open either 'aiwc.wbt' in 'worlds' directory of AI World Cup simulator release. When you 'run (ctrl + 2)' the simulation, the Referee program begins a game by calling two AI Soccer sample programs as the team AIs.
 
 
-### **3. Set some options or AI programs to be used by the simulation**
+### **3. You can set some options or AI programs to be used by the simulation**
 
 'config.json' file in the root directory of 'test_world' simulation sets some game options and set players.
 
