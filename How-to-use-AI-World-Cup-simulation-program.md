@@ -5,21 +5,31 @@ AI World Cup simulation runs on Webots Robot Simulator. Below explains how to us
 Please refer to [How to Install Webots](https://github.com/aiwc/test_world/wiki/Webots-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95).
 
 
-### **2. Borrow our Webots PRO License**
+### **2. Run test_world in Webots**
 
-To run AI World Cup simulation, Webots Robot Simulator PRO license is required. Join [Webots Official Website](https://www.cyberbotics.com/) and send your account email address to [aiwc@rit.kaist.ac.kr](aiwc@rit.kaist.ac.kr) to borrow our PRO license until the AI World Cup main rounds end. We will add your account to our AI World Cup user group.
-
-
-### **3. Run test_world in Webots**
-
-Run Webots and open either 'aiwc_linux.wbt' or 'aiwc_windows.wbt' based on your operating system in 'worlds' directory of AI World Cup simulator release. When you 'run (ctrl + 2)' the simulation, the Referee program begins a game by calling two AI Soccer sample programs as the team AIs.
+Run Webots and open either 'aiwc.wbt' in 'worlds' directory of AI World Cup simulator release. When you 'run (ctrl + 2)' the simulation, the Referee program begins a game by calling two AI Soccer sample programs as the team AIs.
 
 
-### **4. Set which program to be called by the Referee program**
+### **3. Set some options or AI programs to be used by the simulation**
 
-To use the executable AI program you developed, go to the scene tree (ctrl + t) and set either 'teamAexecutable' or 'teamBExecutable' field in 'Referee' node to your executable path. The referee program's current working directory is 'testworld/controllers/supervisor' that the relative path should be set accordingly.
+'config.json' file in the root directory of 'test_world' simulation sets some game options and set players.
 
+Fields in "rule" specify the game options:
+1. "game_time": the game duration in seconds (default: 300).
+2. "deadlock_reset": if set to false, 'Deadlock' rule in [Game Rules](https://github.com/aiwc/test_world/wiki/Game-Rules) is ignored (default: true).
+3. "goal_area_foul": if set to false, 'Foul in the Goal Area' rule in [Game Rules](https://github.com/aiwc/test_world/wiki/Game-Rules) is ignored (default: true).
+4. "penalty_area_foul": if set to false, 'Foul in the Penalty Area' rule in [Game Rules](https://github.com/aiwc/test_world/wiki/Game-Rules) is ignored (default: true).
 
-P.S. By default configuration, Webots simulator is set to start the simulation as soon as the world is loaded. Since the field values (i.e. executable paths, etc.) should be managed before starting the simulation, go to Preferences->General and set 'Startup mode' to 'Pause'.
+Fields in "team_a" and "team_b" specify the AI Soccer players' information:
+1. "name": the team's name
+2. "executable": the team AI executable path **(this must be specified correctly on both teams to run the simulation)**
+3. "datapath": the path where AI can output some files 
 
-P.S. For faster simulation, you can lower the quality of the main view. Go to Preferences->OpenGL and set 'Main 3D view anti-aliasing' to 'off' and check 'Disable shadows' and 'Disable shaders' boxes.
+Fields in "commentator" and "reporter" specify the AI Commentator's and AI Reporter's information, respectively:
+1. "name": the commentator/reporter's name
+2. "executable": the commentator/reporter AI executable path **(when this field is empty, the simulation runs without the commentator/reporter)**
+3. "datapath": the path where AI can output some files 
+
+P.S. By default configuration, Webots simulator is set to start the simulation as soon as the world is loaded. Since the configuration file ('config.json') is only read at the beginning of the simulation, it is better to set the default start mode as 'Pause'. Go to Preferences->General and set 'Startup mode' to 'Pause'.
+
+P.S. For faster simulation, you can lower the quality of the main view. Go to Preferences->OpenGL and set 'Main 3D view anti-aliasing' to 'off' and check 'Disable shadows' and 'Disable shaders' boxes. This will not affect the data received by the AI programs.
