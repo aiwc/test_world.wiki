@@ -10,11 +10,11 @@ Please refer to [How to Install Webots](https://github.com/aiwc/test_world/wiki/
 Run Webots and open either 'aiwc.wbt' in 'worlds' directory of AI World Cup simulator release. When you 'run (ctrl + 2)' the simulation, the Referee program begins a game by calling two AI Soccer sample programs as the team AIs.
 
 
-### **3. You can set some options or AI programs to be used by the simulation**
+### **3. You may modify configuration file 'config.json'**
 
 'config.json' file in the root directory of 'test_world' simulation sets some game options and set players.
 
-Fields in "rule" specify the game options:
+Fields in "rule" specify the game options (in the official matches, default values will be used):
 1. "game_time": the game duration in seconds (default: 300).
 2. "deadlock_reset": if set to false, 'Deadlock' rule in [Game Rules](https://github.com/aiwc/test_world/wiki/Game-Rules) is ignored (default: true).
 3. "goal_area_foul": if set to false, 'Foul in the Goal Area' rule in [Game Rules](https://github.com/aiwc/test_world/wiki/Game-Rules) is ignored (default: true).
@@ -30,6 +30,6 @@ Fields in "commentator" and "reporter" specify the AI Commentator's and AI Repor
 2. "executable": the commentator/reporter AI executable path **(when this field is empty, the simulation runs without the commentator/reporter)**
 3. "datapath": the path where AI can output some files 
 
-P.S. By default configuration, Webots simulator is set to start the simulation as soon as the world is loaded. Since the configuration file ('config.json') is only read at the beginning of the simulation, it is better to set the default start mode as 'Pause'. Go to Preferences->General and set 'Startup mode' to 'Pause'.
+p.s. By default configuration, Webots simulator is set to start the simulation as soon as the world is loaded. Since the configuration file ('config.json') is only read at the beginning of the simulation, it is better to set the default start mode as 'Pause'. Go to Preferences->General and set 'Startup mode' to 'Pause'.
 
-P.S. For faster simulation, you can lower the quality of the main view. Go to Preferences->OpenGL and set 'Main 3D view anti-aliasing' to 'off' and check 'Disable shadows' and 'Disable shaders' boxes. This will not affect the data received by the AI programs.
+p.s. For faster simulation, you can lower the quality of the main view. Go to Preferences->OpenGL and set 'Main 3D view anti-aliasing' to 'off' and check 'Disable shadows' and 'Disable shaders' boxes. This will not affect the data received by the AI programs.
