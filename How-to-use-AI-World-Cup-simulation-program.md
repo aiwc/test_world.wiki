@@ -16,7 +16,7 @@ Run Webots and open either 'aiwc.wbt' in 'worlds' directory of AI World Cup simu
 
 Fields in "rule" specify the game options (in the official matches, default values will be used):
 1. "game_time": the game duration in seconds (default: 300).
-2. "deadlock_reset": if set to false, 'Deadlock' rule in [Game Rules](https://github.com/aiwc/test_world/wiki/Game-Rules) is ignored (default: true).
+2. "deadlock": if set to false, 'Deadlock' rule in [Game Rules](https://github.com/aiwc/test_world/wiki/Game-Rules) is ignored (default: true).
 3. "goal_area_foul": if set to false, 'Foul in the Goal Area' rule in [Game Rules](https://github.com/aiwc/test_world/wiki/Game-Rules) is ignored (default: true).
 4. "penalty_area_foul": if set to false, 'Foul in the Penalty Area' rule in [Game Rules](https://github.com/aiwc/test_world/wiki/Game-Rules) is ignored (default: true).
 
