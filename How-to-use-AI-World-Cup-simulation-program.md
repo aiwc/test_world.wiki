@@ -19,9 +19,9 @@ Open either 'aiwc.wbt' or 'aiwc_simple.wbt' in 'worlds' directory of AI World Cu
 
 Fields in "rule" specify the game options (in the official matches, default values will be used):
 1. "game_time": the game duration in seconds (default: 300).
-2. "deadlock": if set to false, 'Deadlock' rule in [Game Rules](https://github.com/aiwc/test_world/wiki/Game-Rules) is ignored (default: true).
-3. "goal_area_foul": if set to false, 'Foul in the Goal Area' rule in [Game Rules](https://github.com/aiwc/test_world/wiki/Game-Rules) is ignored (default: true).
-4. "penalty_area_foul": if set to false, 'Foul in the Penalty Area' rule in [Game Rules](https://github.com/aiwc/test_world/wiki/Game-Rules) is ignored (default: true).
+2. "deadlock": if set to false, 'Deadlock' rules are [Game Rules](https://github.com/aiwc/test_world/wiki/Game-Rules) is ignored (default: true).
+3. "goal_area_foul": if set to false, 'Foul in the Goal Area' rules in [Game Rules](https://github.com/aiwc/test_world/wiki/Game-Rules) are ignored (default: true).
+4. "penalty_area_foul": if set to false, 'Foul in the Penalty Area' rules in [Game Rules](https://github.com/aiwc/test_world/wiki/Game-Rules) are ignored (default: true).
 
 Fields in "team_a" and "team_b" specify the AI Soccer players' information:
 1. "name": the team's name
