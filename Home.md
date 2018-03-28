@@ -1,1 +1,1 @@
-Welcome to the test_world wiki!
+Welcome to the AI World Cup Simulation wiki!
