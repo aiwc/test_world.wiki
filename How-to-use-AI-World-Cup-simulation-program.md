@@ -4,13 +4,16 @@ AI World Cup simulation runs on Webots Robot Simulator. Below explains how to us
 
 Please refer to [How to Install Webots](https://github.com/aiwc/test_world/wiki/Webots-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95).
 
+### **2. Run Webots in "Webots Benchmark" mode**
 
-### **2. Run AI World Cup simulation in Webots**
+When running Webots, three options are possible: "Registered User", "30 Day Trial", and "Webots Benchmark". AI World Cup simulation uses "Webots Benchmark" option, which allows participants to run AI World Cup simulation without a Webots license. **Please do not modify any files on our simulation system except 'config.json' and sample programs provided in 'examples' directory.** Any modification in other files would invalidate the system and Webots would require a license. If any modification was made by a mistake, please download the system again.
 
-Run Webots and open either 'aiwc.wbt' or 'aiwc_simple.wbt' in 'worlds' directory of AI World Cup simulation. When you 'run'(Ctrl + 2) the simulation, the Referee program begins a game by calling two AI Soccer sample programs as the team AIs.
+### **3. Run AI World Cup simulation in Webots**
+
+Open either 'aiwc.wbt' or 'aiwc_simple.wbt' in 'worlds' directory of AI World Cup simulation. When you 'run'(Ctrl + 2) the simulation, the Referee program begins a game by calling two AI Soccer sample programs as the team AIs.
 
 
-### **3. You may modify configuration file 'config.json'**
+### **4. You may modify configuration file 'config.json'**
 
 'config.json' file in the root directory of 'test_world' simulation sets some game options and set players.
 
