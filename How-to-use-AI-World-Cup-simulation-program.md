@@ -1,13 +1,13 @@
-AI World Cup simulation runs on Webots Robot Simulator. Below explains how to use 'test_world' simulation world for AI development.
+AI World Cup simulation runs on Webots Robot Simulator. Below explains how to use AI World Cup simulation world for AI development.
 
 ### **1. Install Webots Robot Simulator**
 
 Please refer to [How to Install Webots](https://github.com/aiwc/test_world/wiki/Webots-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95).
 
 
-### **2. Run test_world in Webots**
+### **2. Run AI World Cup simulation in Webots**
 
-Run Webots and open either 'aiwc.wbt' in 'worlds' directory of AI World Cup simulator release. When you 'run (ctrl + 2)' the simulation, the Referee program begins a game by calling two AI Soccer sample programs as the team AIs.
+Run Webots and open either 'aiwc.wbt' or 'aiwc_simple.wbt' in 'worlds' directory of AI World Cup simulation. When you 'run'(Ctrl + 2) the simulation, the Referee program begins a game by calling two AI Soccer sample programs as the team AIs.
 
 
 ### **3. You may modify configuration file 'config.json'**
