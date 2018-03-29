@@ -8,10 +8,13 @@ Please refer to [How to Install Webots](https://github.com/aiwc/test_world/wiki/
 
 When running Webots, three options are possible: "Registered User", "30 Day Trial", and "Webots Benchmark". AI World Cup simulation uses "Webots Benchmark" option, which allows participants to run AI World Cup simulation without a Webots license. **Please do not modify any files on our simulation system except 'config.json' and sample programs provided in 'examples' directory.** Any modification in other files would invalidate the system and Webots would require a license. If any modification was made by a mistake, please download the system again.
 
+- By default configuration, Webots simulator is set to start the simulation as soon as the world is loaded. Since the configuration file ('config.json') is only read at the beginning of the simulation, it is better to set the default start mode as 'Pause'. Go to Preferences->General and set 'Startup mode' to 'Pause'.
+
 ### **3. Run AI World Cup simulation in Webots**
 
-Open either 'aiwc.wbt' or 'aiwc_simple.wbt' in 'worlds' directory of AI World Cup simulation. When you 'run'(Ctrl + 2) the simulation, the Referee program begins a game by calling two AI Soccer sample programs as the team AIs.
+Open 'aiwc.wbt' in 'worlds' directory of AI World Cup simulation. When you 'run'(Ctrl + 2) the simulation, the Referee program begins a game by calling two AI Soccer sample programs as the team AIs.
 
+- For a faster simulation, you can lower the quality of the main view. Go to Preferences->OpenGL and set 'Main 3D view anti-aliasing' to 'off' and check 'Disable shadows' and 'Disable shaders' boxes. Also, instead of 'aiwc.wbt', you can use 'aiwc_simple.wbt' world file where decorative objects (stadium, grass field, etc.) are trimmed off. Visual effects and decorations will not affect the data received by the AI programs.
 
 ### **4. You may modify configuration file 'config.json'**
 
@@ -32,7 +35,3 @@ Fields in "commentator" and "reporter" specify the AI Commentator's and AI Repor
 1. "name": the commentator/reporter's name
 2. "executable": the commentator/reporter AI executable path **(when this field is empty, the simulation runs without the commentator/reporter)**
 3. "datapath": the path where AI can output some files 
-
-p.s. By default configuration, Webots simulator is set to start the simulation as soon as the world is loaded. Since the configuration file ('config.json') is only read at the beginning of the simulation, it is better to set the default start mode as 'Pause'. Go to Preferences->General and set 'Startup mode' to 'Pause'.
-
-p.s. For faster simulation, you can lower the quality of the main view. Go to Preferences->OpenGL and set 'Main 3D view anti-aliasing' to 'off' and check 'Disable shadows' and 'Disable shaders' boxes. This will not affect the data received by the AI programs.
