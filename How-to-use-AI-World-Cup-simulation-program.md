@@ -34,4 +34,4 @@ Fields in "team_a" and "team_b" specify the AI Soccer players' information:
 Fields in "commentator" and "reporter" specify the AI Commentator's and AI Reporter's information, respectively:
 1. "name": the commentator/reporter's name
 2. "executable": the commentator/reporter AI executable path **(when this field is empty, the simulation runs without the commentator/reporter)**
-3. "datapath": the path where AI can output some files **(in v0.5, "datapath" for the commentator/reporter is the relative path from "(test_world root directory)/controllers/supervisor". This will be fixed in the next release)**
+3. "datapath": the path where AI can output some files **(in v0.5, "datapath" for the commentator/reporter is the relative path from "(test_world root directory)/controllers/supervisor" that "../../" should be added in front of the path to be work as same as "datapath" of AI Soccer players. This will be fixed in the next release)**
