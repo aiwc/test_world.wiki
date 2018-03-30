@@ -18,7 +18,7 @@ Open 'aiwc.wbt' in 'worlds' directory of AI World Cup simulation. When you 'run'
 
 ### **4. You may modify configuration file 'config.json'**
 
-'config.json' file in the root directory of 'test_world' simulation sets some game options and set players.
+'config.json' file in the root directory of 'test_world' simulation sets some game options and set players. **"executable" and "datapath" paths are the relative paths from the root directory of 'test_world' simulation.**
 
 Fields in "rule" specify the game options (in the official matches, default values will be used):
 1. "game_time": the game duration in seconds (default: 300).
@@ -29,9 +29,9 @@ Fields in "rule" specify the game options (in the official matches, default valu
 Fields in "team_a" and "team_b" specify the AI Soccer players' information:
 1. "name": the team's name
 2. "executable": the team AI executable path **(this must be specified correctly on both teams to run the simulation)**
-3. "datapath": the path where AI can output some files 
+3. "datapath": the path where AI can output some files
 
 Fields in "commentator" and "reporter" specify the AI Commentator's and AI Reporter's information, respectively:
 1. "name": the commentator/reporter's name
 2. "executable": the commentator/reporter AI executable path **(when this field is empty, the simulation runs without the commentator/reporter)**
-3. "datapath": the path where AI can output some files 
+3. "datapath": the path where AI can output some files **(in v0.5, "datapath" for the commentator/reporter is the relative path from "(test_world root directory)/controllers/supervisor". This will be fixed in the next release)**
