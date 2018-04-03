@@ -6,8 +6,8 @@ AI World Cup simulation runs on Webots Robot Simulator. Below explains how to us
 
 Two Python packages are required for running Python scripts in examples directory.
 
-1. autobahn (17.10.1 >=)
-2. u-msgpack-python (2.4.1 >=)
+1. autobahn (tested with 17.10.1)
+2. u-msgpack-python (tested with 2.4.1)
 
 
 ### **1. Install Webots Robot Simulator**
