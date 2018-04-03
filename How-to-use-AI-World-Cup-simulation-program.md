@@ -1,5 +1,7 @@
 AI World Cup simulation runs on Webots Robot Simulator. Below explains how to use AI World Cup simulation world for AI development.
 
+- In examples directory, prebuilt C++ executables for Windows (*.exe files) were compiled with Visual Studio 2017's build tools. If the executables are not working, either install runtime library corresponding to Visual Studio 2017 or recompile using cmake and build tool installed in local environment.
+
 ### **0. (Python users only) Install required packages**
 
 - In C++ programs, the required libraries are packaged in our repository that C++ users can skip this section.
