@@ -1,5 +1,15 @@
 AI World Cup simulation runs on Webots Robot Simulator. Below explains how to use AI World Cup simulation world for AI development.
 
+### **0. (Python users only) Install required packages**
+
+- In C++ programs, the required libraries are packaged in our repository that C++ users can skip this section.
+
+Two Python packages are required for running Python scripts in examples directory.
+
+1. autobahn (17.10.1 >=)
+2. u-msgpack-python (2.4.1 >=)
+
+
 ### **1. Install Webots Robot Simulator**
 
 Please refer to [How to Install Webots](https://github.com/aiwc/test_world/wiki/Webots-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95).
