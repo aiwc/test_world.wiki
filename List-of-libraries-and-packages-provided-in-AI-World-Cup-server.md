@@ -1,4 +1,4 @@
-In AI World Cup server, where both the Web Simulator and the qualifying/main rounds would run, following libraries will be installed by default. The operating system is Ubuntu 16.04.
+In AI World Cup server, where both the Web Simulator and the qualifying/main rounds would run, following libraries and packages will be installed by default. The operating system is Ubuntu 16.04.
 
 - NVIDIA CUDA 8.0 & CuDNN 6.0
 - Python2 (2.7.11) - To use Python2, add "#!/usr/bin/python2" at the beginning of the python script.
