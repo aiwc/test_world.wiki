@@ -1,6 +1,6 @@
 - AI Soccer is held between two teams consisting of 5 AI Soccer agents each.
 
-- Game Duration: One game is held for 5 minutes (300 seconds).
+- Game Duration: One game is held for 5 minutes. In the qualifying/main rounds, two 5 minute games will be held for each match and scores of two games will be summed.
 
 - Goal: A goal happens when the center of the ball crosses the goal area. The position of all agents and the ball are reset to the initial position.
 
