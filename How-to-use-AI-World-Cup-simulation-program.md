@@ -10,6 +10,7 @@ Two Python packages are required for running Python scripts in examples director
 
 1. autobahn (tested with 17.10.1)
 2. u-msgpack-python (tested with 2.4.1)
+3. twisted (tested with 17.9.0)
 
 
 ### **1. Install Webots Robot Simulator**
