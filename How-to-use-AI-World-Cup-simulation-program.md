@@ -19,8 +19,9 @@ Please refer to [How to Install Webots](https://github.com/aiwc/test_world/wiki/
 
 ### **2. Run AI World Cup simulation in Webots**
 
-Open 'aiwc.wbt' in 'worlds' directory of AI World Cup simulation. When you 'run'(Ctrl + 2) the simulation, the Referee program begins a game by calling two AI Soccer sample programs as the team AIs.
+Open 'aiwc.wbt' in 'worlds' directory of AI World Cup simulation. When you 'run' (Ctrl + 2) the simulation, the Referee program begins a game by calling two AI Soccer sample programs as the team AIs.
 
+- In the release versions, prebuilt binaries for simulation are provided by default. If the prebuilt binaries do not work, please open the Webots text editor (Ctrl + E), open each source code for binaries ('controllers/soccer_robot/soccer_robot.cpp', 'controllers/supervisor/supervisor.cpp', and 'plugins/physics/collision_detector/collision_detector.cpp'), and build each binary by pressing Build (F7).
 - For a faster simulation, you can lower the quality of the main view. Go to Tools->Preferences->OpenGL and set 'Main 3D view anti-aliasing' to 'off' and check 'Disable shadows' and 'Disable shaders' boxes.
 
 ### **3. Modify configuration file 'config.json'**
