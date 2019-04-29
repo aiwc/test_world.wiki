@@ -1,4 +1,4 @@
-AI World Cup simulation runs on Webots Robot Simulator. Below explains how to use AI World Cup simulation world for AI development.
+AI World Cup simulation runs on Webots Robot Simulator in Linux operating system (tested with Ubuntu 16.04). Below explains how to use AI World Cup simulation world for AI development.
 
 ### **0. (Python users only) Install required packages**
 
