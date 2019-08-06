@@ -6,9 +6,9 @@ AI World Cup simulation runs on Webots Robot Simulator in Linux operating system
 
 Two Python packages are required for running Python scripts in examples directory.
 
-1. autobahn (tested with 19.3.3)
-2. msgpack-python (tested with 0.5.6) - If *"ImportError: cannot import name MsgPackSerializer"* happens even with msgpack-python installed, install u-msgpack-python instead (tested with 2.4.1)
-3. twisted (tested with 19.2.0)
+1. autobahn (tested with 19.8.1)
+2. msgpack-python (tested with 0.5.6) - If *"ImportError: cannot import name MsgPackSerializer"* happens even with msgpack-python installed, install u-msgpack-python instead (tested with 2.5.1)
+3. twisted (tested with 19.7.0)
 
 
 ### **1. Install Webots Robot Simulator**
