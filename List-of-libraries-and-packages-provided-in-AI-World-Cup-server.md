@@ -12,4 +12,4 @@ In AI World Cup server, where both the Web Simulator and the qualifying/main rou
 - (python) keras (2.2.4)
 - (python) opencv-python (4.1.0.25)
 
-To use other libraries, the participants should embed the library modules in the submission of AI algorithm. Please check if your program can be run in the Web Simulator.
+To use other libraries, the participants should embed the library modules in the submission of AI algorithm. Also, we may add install more libraries to the server if many participants use specific libraries.
