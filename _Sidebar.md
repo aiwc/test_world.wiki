@@ -1,4 +1,4 @@
-**[How to Install Webots](How-to-Install-Webots)**
+**[How to install Webots](How-to-Install-Webots)**
 
 **[How to use AI World Cup simulation program](How-to-use-AI-World-Cup-simulation-program)**
 
