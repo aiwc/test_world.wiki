@@ -13,7 +13,7 @@ Two Python packages are required for running Python scripts in examples director
 
 ### **1. Install Webots Robot Simulator**
 
-Please refer to [How to Install Webots](https://github.com/aiwc/test_world/wiki/How-to-Install-Webots).
+Please refer to Webots official website's [installation procedure](https://www.cyberbotics.com/doc/guide/installation-procedure). **AI World Cup 2019 uses Webots R2019b.**
 
 - By default configuration, Webots simulator is set to run the simulation as soon as the world is loaded. Since the configuration file ('config.json') is only read at the beginning of the simulation, it is advised to set the default start mode as 'Pause'. Go to Tools->Preferences->General and set 'Startup mode' to 'Pause'.
 
