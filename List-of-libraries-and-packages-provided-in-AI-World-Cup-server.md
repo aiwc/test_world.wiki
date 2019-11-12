@@ -7,7 +7,7 @@ In AI World Cup server, where both the Web Simulator and the qualifying/main rou
 - (python) msgpack-python (0.5.6)
 - (python) u-msgpack-python (2.5.1)
 - (python) tensorflow-gpu (1.14.0)
-- (python) pytorch (1.2.0)
+- (python) torch (1.2.0)
 - (python) h5py (2.9.0)
 - (python) twisted (19.7.0)
 - (python) keras (2.2.4)
