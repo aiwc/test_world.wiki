@@ -6,6 +6,6 @@ Welcome to the AI World Cup Simulation wiki!
 
 - **[List of libraries and packages provided in AI World Cup server](List-of-libraries-and-packages-provided-in-AI-World-Cup-server)**
 
-- **[AI World Cup Manual](https://github.com/aiwc/aiwc_manual/wiki/AIWC-Main)**
+- **[AI Soccer Manual](AI-Soccer-Manual)**
 
 - **[Q&A](Q&A)**
